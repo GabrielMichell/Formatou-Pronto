@@ -5,8 +5,9 @@
 ### Seus programas de volta em um clique
 
 Formatou o PC e bateu aquela preguiça de baixar tudo de novo, um por um?
-Marque o que você quer, aperte **Instalar tudo** e pronto: ele baixa e instala
-tudo de uma vez, **sempre das fontes oficiais** de cada programa.
+Marque o que você quer, aperte **Instalar selecionados** e pronto: ele baixa e instala
+tudo de uma vez, **sempre das fontes oficiais** de cada programa. Se quiser tudo de
+uma vez, o botão **Instalar tudo** instala os 112 programas.
 
 ![Versão](https://img.shields.io/github/v/release/GabrielMichell/Formatou-Pronto?label=vers%C3%A3o&color=0EA5B7)
 ![Downloads](https://img.shields.io/github/downloads/GabrielMichell/Formatou-Pronto/total?label=downloads&color=0EA5B7)
@@ -24,10 +25,10 @@ Windows 10/11 64 bits · não precisa instalar nada, é só abrir · feito por [
 
 1. **Escolha os programas** — são **112 programas conhecidos e confiáveis** em 14 categorias (navegadores, jogos, conversa, música e vídeo, trabalho, ferramentas e muito mais), cada um com sua logo de verdade.
 2. Ou comece por um **perfil pronto**: Básico, Gamer, Trabalho, Estudos, Edição de vídeo e Arquitetura e 3D — e pode **combinar vários** de uma vez.
-3. Aperte **🚀 Instalar tudo** e acompanhe: ele mostra o programa da vez, o progresso e a fila, em linguagem simples.
+3. Aperte **Instalar selecionados** (só os marcados) ou **Instalar tudo** (os 112 programas) e acompanhe: ele mostra o programa da vez, o progresso e a fila, em linguagem simples.
 4. Ele **pula o que você já tem**, avisa se faltar internet ou espaço, e só pede para reiniciar **no final**, se algum programa precisar.
 
-![Perfis combinados: Gamer + Trabalho, 38 programas marcados](screenshots/02-perfis.png)
+![Perfis combinados: Gamer + Edição de vídeo, 35 programas marcados](screenshots/02-perfis.png)
 
 ## O que ele tem de bom
 
